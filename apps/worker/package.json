@@ -14,8 +14,8 @@
   },
   "dependencies": {
     "@app/contracts": "workspace:*",
-    "bullmq": "^6.7.10",
-    "ioredis": "^6.1.0",
+    "bullmq": "^6.7.13",
+    "ioredis": "^6.1.1",
     "pino": "^10.4.0",
     "zod": "^4.6.7"
   },
